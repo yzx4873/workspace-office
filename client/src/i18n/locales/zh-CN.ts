@@ -2896,7 +2896,7 @@ export default {
     start: '开始使用',
     stepSelectTasks: '选择日常任务',
     stepConnectWindow: '检测并连接窗口',
-    welcomeTitle: '欢迎使用 MaaPetit',
+    welcomeTitle: '欢迎使用 Workspace Office',
     welcomeSubtitle: '《星布谷地》桌面自动化与种植规划伴侣，完成 {{count}} 步即可开始日常挂机。',
     githubRepo: 'GitHub 官方仓库',
     qqGroup: '官方 QQ 群：1131051992 / 1139251633 / 1129074063 / 1140330401 / 633120135',

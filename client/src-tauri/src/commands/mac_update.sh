@@ -28,7 +28,7 @@ mounted=yes
 ditto image/MaaPetit.app next.app
 detach
 codesign --verify --deep --strict next.app
-[[ $(plutil -extract CFBundleIdentifier raw next.app/Contents/Info.plist) == org.maapetit.desktop ]]
+[[ $(plutil -extract CFBundleIdentifier raw next.app/Contents/Info.plist) == org.workspaceoffice.desktop ]]
 [[ $(plutil -extract version raw next.app/Contents/Resources/runtime/interface.json) == "$version" ]]
 [[ -x next.app/Contents/MacOS/MaaPetit ]]
 # Never arm an installer orphaned during verification or staging.

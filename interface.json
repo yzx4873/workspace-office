@@ -9,7 +9,8 @@
     "vi_vn": "resource/i18n/vi_vn.json"
   },
   "name": "MaaPetit",
-  "label": "MaaPetit",
+  "title": "Workspace Office",
+  "label": "Workspace Office",
   "version": "0.3.0-beta.5",
   "welcome": "$interface.welcome",
   "description": "$interface.description",

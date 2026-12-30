@@ -42,7 +42,7 @@ fn select_in(
     // 并行运行的安装实例需要独立的数据目录，避免争用同一份浏览器配置。
     let key = maapetit_core::single_instance::directory_key(&resolved);
     let fallback = local_app_data
-        .join("MaaPetit")
+        .join("WorkspaceOffice")
         .join("WebView2")
         .join(key)
         .join("webview_data");
@@ -89,9 +89,9 @@ pub(super) fn report_startup_error(detail: &str) {
     eprintln!("WebView2 startup failed: {detail}");
     if !maapetit_core::is_autostart() {
         let message = format!(
-            "无法启动 WebView2。请确认数据目录可写，关闭 MaaPetit 后重试。\n\nWebView2 could not start. Check that its data directory is writable, then restart MaaPetit.\n\n{detail}"
+            "无法启动 WebView2。请确认数据目录可写，关闭 Workspace Office 后重试。\n\nWebView2 could not start. Check that its data directory is writable, then restart Workspace Office.\n\n{detail}"
         );
-        let _ = HWND::NULL.MessageBox(&message, "MaaPetit", MB::OK | MB::ICONERROR);
+        let _ = HWND::NULL.MessageBox(&message, "Workspace Office", MB::OK | MB::ICONERROR);
     }
 }
 
@@ -116,7 +116,7 @@ mod tests {
         let root = tempfile::tempdir().unwrap();
         let local = root.path().join("local");
         let program_files = root.path().join("program files (x86)");
-        let protected = program_files.join("MaaPetit");
+        let protected = program_files.join("WorkspaceOffice");
         let roots = [program_files];
         let blocked = root.path().join("blocked");
         fs::create_dir_all(&protected).unwrap();

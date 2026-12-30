@@ -2947,7 +2947,7 @@ export default {
     start: 'Get Started',
     stepSelectTasks: 'Select Daily Tasks',
     stepConnectWindow: 'Detect & Connect Window',
-    welcomeTitle: 'Welcome to MaaPetit',
+    welcomeTitle: 'Welcome to Workspace Office',
     welcomeSubtitle: 'Desktop automation & farming planner for Petit Planet. Finish {{count}} steps to get started.',
     githubRepo: 'Official GitHub Repo',
     qqGroup: 'Official QQ Groups: 1131051992 / 1139251633 / 1129074063 / 1140330401 / 633120135',

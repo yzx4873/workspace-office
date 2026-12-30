@@ -2935,7 +2935,7 @@ export default {
     start: '利用開始',
     stepSelectTasks: 'デイリータスクを選択',
     stepConnectWindow: 'ウィンドウを検出して接続',
-    welcomeTitle: 'MaaPetit へようこそ',
+    welcomeTitle: 'Workspace Office へようこそ',
     welcomeSubtitle: 'プチプラネット向け自動化・栽培プランナー。{{count}} ステップで準備完了です。',
     githubRepo: '公式 GitHub リポジトリ',
     qqGroup: '公式 QQ グループ：1131051992 / 1139251633 / 1129074063 / 1140330401 / 633120135',

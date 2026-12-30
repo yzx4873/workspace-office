@@ -2923,7 +2923,7 @@ export default {
     start: '시작하기',
     stepSelectTasks: '일일 작업 선택',
     stepConnectWindow: '창 감지 및 연결',
-    welcomeTitle: 'MaaPetit에 오신 것을 환영합니다',
+    welcomeTitle: 'Workspace Office에 오신 것을 환영합니다',
     welcomeSubtitle: '데스크톱 자동화 및 재배 플래너. {{count}}단계만 마치면 바로 시작할 수 있습니다.',
     githubRepo: '공식 GitHub 저장소',
     qqGroup: '공식 QQ 그룹: 1131051992 / 1139251633 / 1129074063 / 1140330401 / 633120135',

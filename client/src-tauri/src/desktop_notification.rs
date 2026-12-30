@@ -7,10 +7,10 @@ use windows::{
 };
 use winreg::{enums::HKEY_CURRENT_USER, RegKey};
 
-const ID: &str = "org.maapetit.desktop";
-const APP: &str = r"Software\Classes\AppUserModelId\org.maapetit.desktop";
+const ID: &str = "org.workspaceoffice.desktop";
+const APP: &str = r"Software\Classes\AppUserModelId\org.workspaceoffice.desktop";
 // A portable copy must not carry consent to another Windows account or directory.
-const PREFERENCES: &str = r"Software\MaaPetit\DesktopNotifications";
+const PREFERENCES: &str = r"Software\WorkspaceOffice\DesktopNotifications";
 struct Windows(String);
 
 fn scope(root: &std::path::Path) -> String {
@@ -84,7 +84,7 @@ impl Desktop for Windows {
             return Ok(());
         }
         root.create_subkey(APP)
-            .and_then(|(key, _)| key.set_value("DisplayName", &"MaaPetit"))
+            .and_then(|(key, _)| key.set_value("DisplayName", &"Workspace Office"))
             .map_err(|_| "Registration failed")
     }
     fn save(&self, enabled: bool) -> Result<(), &'static str> {

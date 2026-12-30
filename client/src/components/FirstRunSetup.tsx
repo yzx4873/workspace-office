@@ -434,7 +434,7 @@ export function FirstRunSetup() {
                       {!logoError ? (
                         <img
                           src="/favicon.png"
-                          alt="MaaPetit"
+                          alt="Workspace Office"
                           className="w-full h-full object-cover"
                           onError={() => setLogoError(true)}
                         />
@@ -447,7 +447,7 @@ export function FirstRunSetup() {
                         id="first-run-title"
                         className="text-title leading-tight font-semibold text-text-primary"
                       >
-                        {t('firstRun.welcomeTitle', '欢迎使用 MaaPetit')}
+                        {t('firstRun.welcomeTitle', '欢迎使用 Workspace Office')}
                       </h1>
                       <p className="text-body text-text-secondary mt-0.5 max-w-[420px]">
                         {t('firstRun.welcomeSubtitle', {

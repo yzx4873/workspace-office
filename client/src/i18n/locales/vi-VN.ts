@@ -2823,7 +2823,7 @@ export default {
     start: 'Bắt đầu',
     stepSelectTasks: 'Chọn tác vụ hằng ngày',
     stepConnectWindow: 'Phát hiện & Kết nối cửa sổ',
-    welcomeTitle: 'Chào mừng đến với MaaPetit',
+    welcomeTitle: 'Chào mừng đến với Workspace Office',
     welcomeSubtitle: 'Trợ lý tự động hóa & lập kế hoạch cày cuốc trên máy tính cho Petit Planet. Hoàn thành {{count}} bước để bắt đầu.',
     githubRepo: 'Kho GitHub chính thức',
     qqGroup: 'Nhóm QQ chính thức: 1131051992 / 1139251633 / 1129074063 / 1140330401 / 633120135',

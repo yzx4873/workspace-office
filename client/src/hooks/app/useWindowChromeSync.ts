@@ -32,7 +32,7 @@ export function useWindowChromeSync(bindings: AppBindings) {
 
     // 同时更新托盘 tooltip（只显示项目名称）
     if (isTauri()) {
-      invoke('update_tray_tooltip', { tooltip: projectInterface.name }).catch((err) => {
+      invoke('update_tray_tooltip', { tooltip: title }).catch((err) => {
         log.warn('设置托盘 tooltip 失败:', err);
       });
     }

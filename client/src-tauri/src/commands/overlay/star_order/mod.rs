@@ -276,7 +276,7 @@ async fn show_bell(
                     loaded.notify_one();
                 }
             })
-            .title("MaaPetit StarDash")
+            .title("Workspace Office StarDash")
             .visible(false)
             .focused(false)
             .focusable(false)

@@ -826,7 +826,7 @@ fn create_overlay_window(
         OVERLAY_WINDOW_LABEL,
         WebviewUrl::App("index.html?window=debug-overlay".into()),
     )
-    .title("MaaPetit Debug Overlay")
+    .title("Workspace Office Debug Overlay")
     .inner_size(DEFAULT_WIDTH_LOGICAL, DEFAULT_HEIGHT_LOGICAL)
     .decorations(false)
     .always_on_top(true)

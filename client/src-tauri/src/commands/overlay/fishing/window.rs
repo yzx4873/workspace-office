@@ -46,7 +46,7 @@ fn create_overlay_window_for_coordinator(app: &AppHandle) {
         OVERLAY_WINDOW_LABEL,
         App("index.html?window=fishing-overlay".into()),
     )
-    .title("MaaPetit Fishing Overlay")
+    .title("Workspace Office Fishing Overlay")
     .inner_size(DEFAULT_WIDTH_LOGICAL, DEFAULT_HEIGHT_LOGICAL)
     .decorations(false)
     .always_on_top(true)
